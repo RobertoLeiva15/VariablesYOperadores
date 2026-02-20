@@ -32,6 +32,23 @@ El programa pide datos al usuario por consola y muestra diferentes resultados se
    Si el usuario no existe muestra un mensaje, si la contrasena esta mal muestra otro mensaje, y si todo esta correcto permite el acceso.  
    Aqui use if y else para validar los datos ingresados.
 
+   ## Respuestas Teóricas
+
+### ¿Para qué se utilizan los operadores lógicos en programación?
+Los operadores lógicos sirven para revisar varias condiciones al mismo tiempo.
+Por ejemplo, el operador && (AND) solo da verdadero si las dos condiciones
+se cumplen. El operador || (OR) da verdadero si al menos una condición
+se cumple. Esto es útil cuando necesitas validar varias cosas a la vez,
+como que un usuario tenga más de 18 años Y que tenga una cuenta activa.
+
+### ¿Por qué es importante declarar correctamente el tipo de dato de una variable?
+Es importante porque cada tipo de variable guarda la información de una forma
+diferente. Si guardas un número con decimales en una variable int, Java
+borra los decimales y pierdes información. Si usas el tipo equivocado también
+puedes tener errores al ejecutar el programa. Por eso hay que elegir bien
+el tipo desde el principio, para que los datos se guarden correctamente
+y el programa funcione sin problemas.
+
 ## Conclusion
 
 Con este proyecto pude practicar lo basico de Java como variables, operadores, condicionales y el uso del switch. 
