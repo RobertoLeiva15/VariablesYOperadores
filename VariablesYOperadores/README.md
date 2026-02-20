@@ -52,7 +52,7 @@ y el programa funcione sin problemas.
 ## Conclusion
 
 Con este proyecto pude practicar lo basico de Java como variables, operadores, condicionales y el uso del switch. 
-Tambien aprendi como interactuar con el usuario desde la consola.
+Tambien pude aprender como interactuar con el usuario desde la consola.
 
 Autor: Roberto Leiva
 Lenguaje: Java
